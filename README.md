@@ -17,7 +17,7 @@ I build complete products end-to-end: full-stack web platforms, Android apps, se
 
 | Project | Tech Stack | Description |
 |---------|-----------|-------------|
-| [Invoice & Transaction Reconciliation System](https://github.com/MohammadNoorAbuAsbe/FinalProject) | React 19 · C# .NET 6 · SQL Server | Full-stack financial platform with AI-powered invoice extraction, real-time collaboration, and fuzzy matching engine |
+| [Invoice & Transaction Reconciliation System](https://github.com/ZeidanK/FinalProject) | React 19 · C# .NET 6 · SQL Server | Full-stack financial platform with AI-powered invoice extraction, real-time collaboration, and fuzzy matching engine |
 | [AI Coding Assistant](https://github.com/MohammadNoorAbuAsbe/coding-assistant) | C# · .NET 10 · WebView2 | Desktop AI coding assistant with 13 tools, multi-provider LLM support, and undo/rollback |
 | [Code-illusion Detangler](https://github.com/MohammadNoorAbuAsbe/Code-illusion) | TypeScript · Node.js · tree-sitter | Open-source CLI + VS Code extension that visualizes AI-written code as semantic micro-cards |
 | [FindersKeeper](https://github.com/MohammadNoorAbuAsbe) | AWS Lambda · Cognito · DynamoDB | Serverless lost & found app with 10 Lambda functions, Cognito auth, and SNS notifications |
